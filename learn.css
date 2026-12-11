@@ -1,0 +1,21 @@
+/* Learning section styles. Uses the colour variables from style.css. */
+.progress-bar{height:8px;background:var(--bg-alt);border:1px solid var(--line);border-radius:99px;overflow:hidden;margin:18px 0 6px}
+.progress-bar>span{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.module{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:0 0 20px}
+.module h2{margin:0 0 4px;font-size:1.35rem}
+.module .count{font-size:.9rem;color:var(--muted)}
+.lesson-list{list-style:none;margin:14px 0 0;padding:0}
+.lesson-list li{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.lesson-list a{color:var(--ink);text-decoration:none;flex:1}
+.lesson-list a:hover{color:var(--accent)}
+.lesson-list .meta{font-size:.85rem;color:var(--muted);white-space:nowrap}
+.lesson-list .soon{color:var(--muted);flex:1}
+.dot{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);flex:none;display:grid;place-items:center;font-size:.8rem;color:#fff}
+.dot.done{background:var(--accent);border-color:var(--accent)}
+.dot.soon{border-style:dashed}
+.lesson{max-width:720px}
+.lesson h1{font-size:clamp(1.9rem,5vw,2.8rem);margin:.2em 0}
+.lesson h3{margin-top:1.8em}
+.crumbs{font-size:.9rem;color:var(--muted)}
+.lesson-nav{display:flex;justify-content:space-between;gap:12px;margin-top:40px;flex-wrap:wrap}
+.btn.done-btn[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
