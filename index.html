@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ayrik Taheri</title>
   <meta name="description" content="Ayrik Taheri: biomedical engineering student at TU Graz and Taekwondo Poomsae athlete and coach. My story, research interests, resume and links.">
-  <meta name="theme-color" content="#0d6b63">
+  <meta name="theme-color" content="#ffffff">
 
   <!-- Link-preview tags (shown when the URL is pasted into email, LinkedIn, Telegram, Slack…).
        TODO: after you know your final domain, change https://ayrikth.github.io/ayriktaheri below. -->
@@ -17,7 +17,7 @@
   <meta property="og:image" content="https://ayrikth.github.io/ayriktaheri/profile.jpg">
   <meta name="twitter:card" content="summary">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d6b63'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23fff'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="style.css">
 
   <!-- Structured data: helps Google show your profile + links correctly. Keep sameAs in sync with your links. -->
@@ -32,9 +32,7 @@
     "sameAs": [
       "https://www.linkedin.com/in/ayrik-biomed/",
       "https://ayriktaheri.substack.com",
-      "https://t.me/ayriktaheri",
-      "https://www.instagram.com/ayriktaheri",
-      "https://www.youtube.com/@AyrikTaheri"
+      "https://www.instagram.com/ayriktaheri"
     ]
   }
   </script>
@@ -56,7 +54,7 @@
   <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href="#top" aria-label="Ayrik Taheri, back to top">
-        <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><rect width="64" height="64" rx="14" fill="var(--accent)"/><text x="32" y="44" font-family="Georgia,serif" font-size="34" font-weight="700" text-anchor="middle" fill="#fff">A</text></svg>
+        <img class="avatar" src="img/avatar-suit.jpg" width="40" height="40" alt="">
         <span>ayriktaheri</span>
       </a>
       <nav aria-label="Primary">
@@ -64,6 +62,7 @@
         <a href="research.html">Research</a>
         <a href="cv.html">Resume</a>
         <a href="#courses">Courses</a>
+        <a href="#work">Work</a>
         <a href="#links">Connect</a>
       </nav>
     </div>
@@ -71,96 +70,92 @@
 
   <main id="main">
 
-    <!-- ───────────── HERO ───────────── -->
+    <!-- ───────────── TOP ───────────── -->
     <section class="hero" id="top">
       <div class="wrap hero-grid">
-        <img class="portrait" src="profile.jpg" srcset="profile-600.jpg 600w, profile.jpg 1000w"
-             sizes="(max-width: 760px) 128px, 200px" width="200" height="200"
-             alt="Portrait of Ayrik Taheri" fetchpriority="high">
-
         <div class="hero-text">
           <p class="eyebrow">Hello, I'm</p>
           <!-- EDIT: your name -->
-          <h1>Ayrik Taheri</h1>
-          <!-- EDIT: one or two sentences. Keep it general: who you are and what this page is for. -->
-          <p class="lead">
-            Biomedical engineering student at TU Graz, and Taekwondo Poomsae athlete and coach.
-            Here you'll find what I work on, what I write, and what I get up to away from the desk.
-          </p>
+          <h1>Ayrik <span>Taheri</span></h1>
+          <!-- EDIT: one sentence: who you are and what you are looking for. -->
+          <p class="lead">Biomedical engineering student at TU Graz, open to research collaboration in regenerative medicine and artificial intelligence in healthcare.</p>
           <div class="cta">
-            <a class="btn primary" href="cv.html">View Resume</a>
-            <div class="socials icons-only">
+            <a class="btn primary" href="#links">Contact me</a>
+            <a class="btn ghost" href="cv.html">Resume</a>
+          </div>
+          <div class="socials icons-only">
               <a class="social" href="https://www.linkedin.com/in/ayrik-biomed/" rel="me noopener" target="_blank" aria-label="LinkedIn" title="LinkedIn"><span class="ico ico-linkedin" aria-hidden="true"></span><span class="label">LinkedIn</span></a>
               <a class="social" href="https://ayriktaheri.substack.com" rel="me noopener" target="_blank" aria-label="Substack" title="Substack"><span class="ico ico-substack" aria-hidden="true"></span><span class="label">Substack</span></a>
-              <a class="social" href="https://t.me/ayriktaheri" rel="me noopener" target="_blank" aria-label="Telegram" title="Telegram"><span class="ico ico-telegram" aria-hidden="true"></span><span class="label">Telegram</span></a>
               <a class="social" href="https://www.instagram.com/ayriktaheri" rel="me noopener" target="_blank" aria-label="Instagram" title="Instagram"><span class="ico ico-instagram" aria-hidden="true"></span><span class="label">Instagram</span></a>
-              <a class="social" href="https://www.youtube.com/@AyrikTaheri" rel="me noopener" target="_blank" aria-label="YouTube" title="YouTube"><span class="ico ico-youtube" aria-hidden="true"></span><span class="label">YouTube</span></a>
               <a class="social" href="mailto:ayriktaheri@gmail.com" aria-label="Email" title="Email"><span class="ico ico-email" aria-hidden="true"></span><span class="label">Email</span></a>
-            </div>
           </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="img/portrait-soft.jpg" width="900" height="1125" alt="Ayrik Taheri on a mountain viewpoint above fields and forest" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ───────────── WHAT I DO ───────────── -->
+    <section id="do" class="section alt">
+      <div class="wrap">
+        <h2>What I do</h2>
+        <div class="grid three">
+          <article class="card do">
+            <span class="do-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7.5 14h9"/></svg></span>
+            <h3>Study &amp; Research</h3>
+            <p>BSc Biomedical Engineering at TU Graz, alongside research and study in regenerative medicine and artificial intelligence in healthcare.</p>
+            <ul class="tags"><li>Regenerative medicine</li><li>AI in healthcare</li></ul>
+            <a class="more" href="research.html">Research &amp; collaboration →</a>
+          </article>
+          <article class="card do">
+            <span class="do-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="4.5" r="2"/><path d="M9 8l2 6-3 7M11 14l4-3 6-5M9 9L4 12"/></svg></span>
+            <h3>Taekwondo coaching</h3>
+            <p>Athlete and coach. I began coaching in 2019 and now teach classes for all ages in Graz.</p>
+            <ul class="tags"><li>Poomsae</li><li>All ages</li></ul>
+            <a class="more" href="#courses">Join a course →</a>
+          </article>
+          <article class="card do">
+            <span class="do-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.6"/><circle cx="17.5" cy="5.5" r="2.6"/><circle cx="17.5" cy="18.5" r="2.6"/><path d="M8.3 10.7l7-3.9M8.3 13.3l7 3.9"/></svg></span>
+            <h3>Social media</h3>
+            <p>Social Media Manager at Segelschule Schwarzlsee, a sailing school in Styria, since October 2026.</p>
+            <ul class="tags"><li>Social media</li><li>Segelschule</li></ul>
+            <a class="more" href="cv.html">See my resume →</a>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ───────────── ABOUT ───────────── -->
+    <!-- ───────────── STORY ───────────── -->
     <section id="about" class="section">
       <div class="wrap">
-        <h2>My story</h2>
         <div class="about-grid">
+          <figure class="story-photo">
+            <img src="img/graz-square.jpg" width="760" height="760" loading="lazy" alt="Ayrik Taheri in Graz on a winter evening">
+          </figure>
           <div class="prose">
-            <!-- EDIT: write 2–3 short paragraphs in your own voice. Medicine is one part of the picture, not the whole of it. -->
-            <p>In 2022 I moved from Iran to Austria to gain experience through studying and working, leaving my family and friends behind. It was a hard decision, and I had to start from scratch. I'm happy I made it, and I'm still growing and building.</p>
-            <p>To be accepted at university I first had to reach C1 German. That took almost two years, and I began my biomedical engineering studies at TU Graz in 2024. The beginning wasn't ideal, and I had many struggles to work through before I found a way of studying that works for me.</p>
-            <p>Today I'm focused on completing my degree while staying active in research and study in regenerative medicine and bioelectronics. Away from the desk I practise and coach Taekwondo Poomsae. I began coaching in January 2019 at Talash, my family's sports club in Iran, and now teach in Graz. I'm also co-manager of Talash. <em>Talash</em> means "effort", and our slogan says it best:</p>
+            <h2>My story</h2>
+            <!-- EDIT: your story. -->
+            <p>In 2022 I moved from Iran to Austria, leaving my family and friends behind. It was a hard decision, and I'm happy I made it. I had to start from scratch: reaching the C1 German needed for university took almost two years, and in 2024 I began biomedical engineering at TU Graz. The beginning wasn't easy, but I found a way of studying that works for me.</p>
+            <p>Away from the desk I practise and coach Taekwondo Poomsae, and I'm co-manager of Talash, my family's sports club in Iran. <em>Talash</em> means "effort", and our slogan says it best:</p>
             <blockquote class="quote">A diamond shines through its cut, and a human being through their effort.</blockquote>
-            <!-- EDIT: written from your own short biography. Adjust the wording any time. -->
           </div>
-          <dl class="facts">
+        </div>
+        <!-- EDIT: change or delete any of these rows -->
+        <dl class="facts">
             <!-- EDIT: change or delete any of these rows -->
             <div><dt>Based in</dt><dd>Graz, Austria</dd></div>
             <div><dt>From</dt><dd>Iran</dd></div>
-            <div><dt>Studying</dt><dd>BSc Biomedical Engineering, TU Graz</dd></div>            <div><dt>Sport</dt><dd>Taekwondo Poomsae, athlete &amp; coach</dd></div>
-            <div><dt>Open to</dt><dd>Research collaboration &amp; team-building in tissue engineering, regenerative medicine, bioelectronics and biomechanics</dd></div>
+            <div><dt>Studying</dt><dd>BSc Biomedical Engineering, TU Graz</dd></div>
+            <div><dt>Sport</dt><dd>Taekwondo Poomsae, athlete &amp; coach</dd></div>
           </dl>
-        </div>
-
-        <h3 class="subhead">What I'm into</h3>
-        <div class="grid three">
-          <article class="card">
-            <div class="icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48"><circle cx="16" cy="18" r="8"/><circle cx="32" cy="16" r="6"/><circle cx="26" cy="32" r="9"/><circle cx="16" cy="18" r="2.5" class="fill"/><circle cx="32" cy="16" r="2" class="fill"/><circle cx="26" cy="32" r="3" class="fill"/></svg>
-            </div>
-            <h3>Work &amp; research</h3>
-            <!-- EDIT: this is where regenerative & bioelectronic medicine lives now: as one interest among several -->
-            <p>Biomedical engineering, with a focus on regenerative and bioelectronic medicine. Currently completing my degree, with research and study alongside it.</p>
-            <p><a class="more" href="research.html">Research &amp; collaboration →</a> &nbsp; <a class="more" href="cv.html">Resume →</a></p>
-          </article>
-
-          <article class="card">
-            <div class="icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48"><path d="M8 40l4-12L32 8l8 8-20 20z"/><path d="M28 12l8 8"/></svg>
-            </div>
-            <h3>Writing</h3>
-            <!-- EDIT -->
-            <p>I write longer pieces on Substack and share shorter updates and links on Telegram.</p>
-          </article>
-
-          <article class="card">
-            <div class="icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48"><circle cx="30" cy="9" r="4"/><path d="M12 42l8-14 8 4 6-10M20 28l-6-8 10-4 8 8"/></svg>
-            </div>
-            <h3>Sport &amp; hobbies</h3>
-            <!-- EDIT -->
-            <p>Taekwondo Poomsae as an athlete and coach, plus training, time in nature and events. The photos live on Instagram.</p>
-          </article>
-        </div>
       </div>
     </section>
 
     <!-- ───────────── COURSES ───────────── -->
-    <section id="courses" class="section">
+    <section id="courses" class="section alt">
       <div class="wrap">
-        <h2>Courses &amp; sign-up</h2>
+        <h2>What I offer</h2>
         <p class="section-intro">Training and classes you can join.</p>
         <!-- EDIT: delete a card when its course is over, or copy one to add a new course. -->
         <div class="grid three">
@@ -180,30 +175,48 @@
             <p class="meta">German · limited places</p>
             <h3>German language class</h3>
             <p>The registration form is in Persian.</p>
-            <p lang="fa" dir="rtl">ثبت‌نام کلاس زبان آلمانی</p>
             <p><a class="more" href="https://forms.gle/KhD5qUBsyFhuZdgk6" rel="noopener" target="_blank">Register →</a></p>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- ───────────── SELECTED WORK ───────────── -->
+    <section id="work" class="section">
+      <div class="wrap">
+        <h2>Selected work</h2>
+        <!-- EDIT: copy this <article> to add another piece of work. -->
+        <article class="work">
+          <a href="https://regenerativemedexplained.com/" rel="noopener" target="_blank" tabindex="-1" aria-hidden="true">
+            <img src="img/work-regen.jpg" width="886" height="562" loading="lazy" alt="">
+          </a>
+          <div>
+            <p class="meta">Website</p>
+            <h3>Regenerative Medicine Explained</h3>
+            <p>My website about how stem cells, engineered tissues and gene editing are used to repair the body, in plain language, with articles, short lessons and a virtual lab.</p>
+            <p><a class="more" href="https://regenerativemedexplained.com/" rel="noopener" target="_blank">Visit the website →</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <!-- ───────────── CONNECT ───────────── -->
-    <section id="links" class="section compact alt">
-      <div class="wrap connect">
+    <section id="links" class="section connect-band">
+      <div class="wrap connect-grid">
         <div>
           <h2>Let's connect</h2>
           <p>LinkedIn is the best way to reach me professionally.</p>
-          <!-- EDIT: your public email -->
-          <p><a href="mailto:ayriktaheri@gmail.com">ayriktaheri@gmail.com</a></p>
+          <a class="btn primary" href="https://www.linkedin.com/in/ayrik-biomed/" rel="me noopener" target="_blank">Connect on LinkedIn</a>
+          <div class="direct">
+            <p class="direct-label">Direct contact</p>
+            <a class="btn direct-mail" href="mailto:ayriktaheri@gmail.com"><span class="ico ico-email" aria-hidden="true"></span>Email me</a>
+          </div>
         </div>
-        <div class="socials">
-          <a class="social" href="https://www.linkedin.com/in/ayrik-biomed/" rel="me noopener" target="_blank" aria-label="LinkedIn" title="LinkedIn"><span class="ico ico-linkedin" aria-hidden="true"></span><span class="label">LinkedIn</span></a>
-          <a class="social" href="https://ayriktaheri.substack.com" rel="me noopener" target="_blank" aria-label="Substack" title="Substack"><span class="ico ico-substack" aria-hidden="true"></span><span class="label">Substack</span></a>
-          <a class="social" href="https://t.me/ayriktaheri" rel="me noopener" target="_blank" aria-label="Telegram" title="Telegram"><span class="ico ico-telegram" aria-hidden="true"></span><span class="label">Telegram</span></a>
-          <a class="social" href="https://www.instagram.com/ayriktaheri" rel="me noopener" target="_blank" aria-label="Instagram" title="Instagram"><span class="ico ico-instagram" aria-hidden="true"></span><span class="label">Instagram</span></a>
-          <a class="social" href="https://www.youtube.com/@AyrikTaheri" rel="me noopener" target="_blank" aria-label="YouTube" title="YouTube"><span class="ico ico-youtube" aria-hidden="true"></span><span class="label">YouTube</span></a>
-          <a class="social" href="mailto:ayriktaheri@gmail.com" aria-label="Email" title="Email"><span class="ico ico-email" aria-hidden="true"></span><span class="label">Email</span></a>
-        </div>
+        <ul class="channels">
+          <li><a href="https://www.instagram.com/ayriktaheri" rel="me noopener" target="_blank"><span class="ico ico-instagram" aria-hidden="true"></span><span class="who"><strong>Instagram</strong><small>Sport and hobbies</small></span><span class="go" aria-hidden="true">→</span></a></li>
+          <li><span class="off"><span class="ico ico-youtube" aria-hidden="true"></span><span class="who"><strong>YouTube</strong><small>Currently deactivated</small></span></span></li>
+          <li><a href="https://ayriktaheri.substack.com" rel="me noopener" target="_blank"><span class="ico ico-substack" aria-hidden="true"></span><span class="who"><strong>Substack</strong><small>Longer pieces</small></span><span class="go" aria-hidden="true">→</span></a></li>
+        </ul>
       </div>
     </section>
   </main>
@@ -211,14 +224,6 @@
   <footer class="site-footer">
     <div class="wrap">
       <span>© <span id="year">2026</span> Ayrik Taheri</span>
-      <div class="socials icons-only">
-        <a class="social" href="https://www.linkedin.com/in/ayrik-biomed/" rel="me noopener" target="_blank" aria-label="LinkedIn" title="LinkedIn"><span class="ico ico-linkedin" aria-hidden="true"></span><span class="label">LinkedIn</span></a>
-        <a class="social" href="https://ayriktaheri.substack.com" rel="me noopener" target="_blank" aria-label="Substack" title="Substack"><span class="ico ico-substack" aria-hidden="true"></span><span class="label">Substack</span></a>
-        <a class="social" href="https://t.me/ayriktaheri" rel="me noopener" target="_blank" aria-label="Telegram" title="Telegram"><span class="ico ico-telegram" aria-hidden="true"></span><span class="label">Telegram</span></a>
-        <a class="social" href="https://www.instagram.com/ayriktaheri" rel="me noopener" target="_blank" aria-label="Instagram" title="Instagram"><span class="ico ico-instagram" aria-hidden="true"></span><span class="label">Instagram</span></a>
-        <a class="social" href="https://www.youtube.com/@AyrikTaheri" rel="me noopener" target="_blank" aria-label="YouTube" title="YouTube"><span class="ico ico-youtube" aria-hidden="true"></span><span class="label">YouTube</span></a>
-        <a class="social" href="mailto:ayriktaheri@gmail.com" aria-label="Email" title="Email"><span class="ico ico-email" aria-hidden="true"></span><span class="label">Email</span></a>
-      </div>
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>
