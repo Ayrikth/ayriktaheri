@@ -177,16 +177,16 @@
             <p><a class="more" href="https://docs.google.com/forms/d/e/1FAIpQLSdvUqQhwbP7ZY44JfRs8qf5kaZ3eW17Laxt2m-ncF6IPZZvLg/viewform" rel="noopener" target="_blank">Sign up →</a></p>
           </article>
           <article class="card">
-            <p class="meta">German · limited places</p>
-            <h3>German language class</h3>
-            <p>The registration form is in Persian.</p>
-            <p><a class="more" href="https://forms.gle/KhD5qUBsyFhuZdgk6" rel="noopener" target="_blank">Register →</a></p>
-          </article>
-          <article class="card">
             <p class="meta">For businesses</p>
             <h3>Website design &amp; management</h3>
             <p>I design websites for businesses and look after them afterwards, so your pages stay up to date.</p>
             <p><a class="more" href="mailto:ayriktaheri@gmail.com?subject=Website%20enquiry">Ask about a website →</a></p>
+          </article>
+          <article class="card">
+            <p class="meta">German · limited places</p>
+            <h3>German language class</h3>
+            <p>The registration form is in Persian.</p>
+            <p><a class="more" href="https://forms.gle/KhD5qUBsyFhuZdgk6" rel="noopener" target="_blank">Register →</a></p>
           </article>
         </div>
       </div>
@@ -196,18 +196,38 @@
     <section id="work" class="section">
       <div class="wrap">
         <h2>Selected work</h2>
-        <!-- EDIT: copy this <article> to add another piece of work. -->
-        <article class="work">
-          <a href="https://regenerativemedexplained.com/" rel="noopener" target="_blank" tabindex="-1" aria-hidden="true">
-            <img src="img/work-regen.jpg" width="886" height="562" loading="lazy" alt="">
-          </a>
-          <div>
-            <p class="meta">Website</p>
-            <h3>Regenerative Medicine Explained</h3>
-            <p>My website about how stem cells, engineered tissues and gene editing are used to repair the body, in plain language, with articles, short lessons and a virtual lab.</p>
-            <p><a class="more" href="https://regenerativemedexplained.com/" rel="noopener" target="_blank">Visit the website →</a></p>
+        <!-- EDIT: copy one <article class="work"> to add another slide. The counter updates by itself. -->
+        <div class="slider">
+          <div class="slides" id="slides" tabindex="0" role="region" aria-label="Selected work, swipe or use the arrows">
+            <article class="work">
+              <a href="https://regenerativemedexplained.com/" rel="noopener" target="_blank" tabindex="-1" aria-hidden="true">
+                <img src="img/work-regen.jpg" width="886" height="562" loading="lazy" alt="">
+              </a>
+              <div>
+                <p class="meta">Website</p>
+                <h3>Regenerative Medicine Explained</h3>
+                <p>How stem cells, engineered tissues and gene editing are used to repair the body, in plain language.</p>
+                <p><a class="more" href="https://regenerativemedexplained.com/" rel="noopener" target="_blank">Visit the website →</a></p>
+              </div>
+            </article>
+            <article class="work">
+              <a href="https://ayrikth.github.io/talash-website/" rel="noopener" target="_blank" tabindex="-1" aria-hidden="true">
+                <img src="img/work-talash.jpg" width="720" height="457" loading="lazy" alt="">
+              </a>
+              <div>
+                <p class="meta">Website · Persian &amp; English</p>
+                <h3>Talash Sports Club</h3>
+                <p>The website of my family's sports club in Iran, with classes, timetable and coaches.</p>
+                <p><a class="more" href="https://ayrikth.github.io/talash-website/" rel="noopener" target="_blank">Visit the website →</a></p>
+              </div>
+            </article>
           </div>
-        </article>
+          <div class="slider-nav">
+            <button type="button" class="slide-btn" data-dir="-1" aria-label="Previous work">←</button>
+            <span class="slide-count" id="slide-count" aria-live="polite">1 / 2</span>
+            <button type="button" class="slide-btn" data-dir="1" aria-label="Next work">→</button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -241,5 +261,44 @@
   </footer>
 
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>
+    /* Selected work slider: moves every 3 seconds, plus arrows and counter.
+       It waits while the pointer or keyboard is on it, and stays still for
+       visitors who have asked their device for reduced motion. */
+    (function () {
+      var track = document.getElementById('slides');
+      var box = track.parentNode;
+      var count = document.getElementById('slide-count');
+      var total = track.children.length;
+      var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+      var mouse = window.matchMedia('(hover: hover)');
+      var timer;
+      function current() { return Math.round(track.scrollLeft / track.clientWidth); }
+      function show() { count.textContent = (current() + 1) + ' / ' + total; }
+      function go(index) {
+        track.scrollTo({ left: ((index + total) % total) * track.clientWidth, behavior: calm.matches ? 'auto' : 'smooth' });
+      }
+      function busy() {
+        return document.hidden || (mouse.matches && box.matches(':hover')) || box.querySelector(':focus-visible');
+      }
+      function restart() {
+        clearInterval(timer);
+        if (total < 2 || calm.matches) return;
+        timer = setInterval(function () { if (!busy()) go(current() + 1); }, 3000);
+      }
+      box.querySelectorAll('.slide-btn').forEach(function (button) {
+        button.addEventListener('click', function () {
+          go(current() + Number(button.dataset.dir));
+          restart();
+        });
+      });
+      box.addEventListener('mouseleave', restart);
+      track.addEventListener('touchstart', restart, { passive: true });
+      track.addEventListener('touchend', restart, { passive: true });
+      track.addEventListener('scroll', show, { passive: true });
+      show();
+      restart();
+    })();
+  </script>
 </body>
 </html>
