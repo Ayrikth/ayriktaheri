@@ -308,3 +308,15 @@ nav a:hover { background: var(--accent-soft); }
 
 /* Small photo at the top of a course card */
 .card-photo { display: block; width: 100%; max-width: 320px; height: auto; border-radius: 10px; margin-bottom: 16px; }
+
+/* Inter, served from this site (SIL Open Font License, https://github.com/rsms/inter) */
+@font-face { font-family: "Inter Site"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("fonts/inter-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter Site"; font-style: italic; font-weight: 100 900; font-display: swap; src: url("fonts/inter-latin-wght-italic.woff2") format("woff2"); }
+:root { --sans: "Inter Site", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+body { font-optical-sizing: auto; }
+h1 { letter-spacing: -.035em; }
+.section h2:not(.card-title):not(.cv-title) { font-weight: 700; letter-spacing: -.028em; }
+.btn, nav a { font-weight: 550; }
+.btn.primary { font-weight: 600; }
+/* Inter is a little wider: keep the six menu entries on one line on phones */
+@media (max-width: 560px) { header nav { gap: 2px; flex-wrap: nowrap; } header nav a { padding: 6px 4px; font-size: .76rem; letter-spacing: -.01em; } }
