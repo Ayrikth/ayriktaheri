@@ -3,22 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ayrik Taheri</title>
-  <meta name="description" content="Ayrik Taheri: biomedical engineering student at TU Graz and Taekwondo Poomsae athlete and coach. My story, research interests, resume and links.">
-  <meta name="theme-color" content="#ffffff">
+  <title>Ayrik Taheri · Portfolio</title>
+  <meta name="description" content="Portfolio of Ayrik Taheri, biomedical engineering student at TU Graz: selected work, website design for businesses, Taekwondo and German classes, experience and contact.">
+  <meta name="theme-color" content="#f6f6f5">
 
   <!-- Link-preview tags (shown when the URL is pasted into email, LinkedIn, Telegram, Slack…).
        TODO: after you know your final domain, change https://ayrikth.github.io/ayriktaheri below. -->
   <link rel="canonical" href="https://ayrikth.github.io/ayriktaheri/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ayrik Taheri">
-  <meta property="og:description" content="My story, research interests, resume, and where to find me online.">
+  <meta property="og:title" content="Ayrik Taheri · Portfolio">
+  <meta property="og:description" content="Selected work, website design for businesses, classes, experience and how to reach me.">
   <meta property="og:url" content="https://ayrikth.github.io/ayriktaheri/">
   <meta property="og:image" content="https://ayrikth.github.io/ayriktaheri/profile.jpg">
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preload" href="fonts/sofia-sans-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
 
   <!-- Structured data: helps Google show your profile + links correctly. Keep sameAs in sync with your links. -->
   <script type="application/ld+json">
@@ -44,8 +46,6 @@
   ║  HOW TO EDIT THIS SITE                                       ║
   ║  Everything you will want to change is plain text in here.   ║
   ║  Search (Ctrl+F) for "EDIT:" to jump to each spot.           ║
-  ║  To add a project / resume entry: copy one <article> or <li>     ║
-  ║  block, paste it right below, change the words. That's it.   ║
   ╚══════════════════════════════════════════════════════════════╝
 -->
 
@@ -56,16 +56,16 @@
     <div class="wrap bar">
       <a class="brand" href="#top" aria-label="Ayrik Taheri, back to top">
         <img class="avatar" src="img/avatar-suit.jpg" width="40" height="40" alt="">
-        <span>ayriktaheri</span>
+        <span>Ayrik<br>Taheri</span>
       </a>
       <nav aria-label="Primary">
-        <a href="#about">Story</a>
+        <a href="#about">About</a>
+        <a href="#work">Works</a>
+        <a href="#courses">Services</a>
         <a href="research.html">Research</a>
         <a href="cv.html">Resume</a>
-        <a href="#courses">Courses</a>
-        <a href="#work">Work</a>
-        <a href="#links">Connect</a>
       </nav>
+      <a class="contact ulink" href="#links">Contact me<span class="arr" aria-hidden="true"></span></a>
     </div>
   </header>
 
@@ -73,194 +73,306 @@
 
     <!-- ───────────── TOP ───────────── -->
     <section class="hero" id="top">
-      <div class="wrap hero-grid">
-        <div class="hero-text">
-          <p class="eyebrow">Hello, I'm</p>
+      <div class="wrap">
+        <p class="tag">Portfolio / Graz</p>
+        <div class="title-wrap">
           <!-- EDIT: your name -->
-          <h1>Ayrik <span>Taheri</span></h1>
-          <!-- EDIT: one sentence: who you are and what you are looking for. -->
-          <p class="lead">Biomedical engineering bachelor's student at TU Graz, keen to gain research experience in regenerative medicine and AI in healthcare. Alongside my studies, I practise Taekwondo and run my own business.</p>
-          <div class="cta">
-            <a class="btn primary" href="#links">Contact me</a>
-            <a class="btn ghost" href="cv.html">Resume</a>
-          </div>
-          <div class="socials icons-only">
-              <a class="social" href="https://www.linkedin.com/in/ayrik-biomed/" rel="me noopener" target="_blank" aria-label="LinkedIn" title="LinkedIn"><span class="ico ico-linkedin" aria-hidden="true"></span><span class="label">LinkedIn</span></a>
-              <a class="social" href="https://ayriktaheri.substack.com" rel="me noopener" target="_blank" aria-label="Substack" title="Substack"><span class="ico ico-substack" aria-hidden="true"></span><span class="label">Substack</span></a>
-              <a class="social" href="https://www.instagram.com/ayriktaheri" rel="me noopener" target="_blank" aria-label="Instagram" title="Instagram"><span class="ico ico-instagram" aria-hidden="true"></span><span class="label">Instagram</span></a>
-              <a class="social" href="https://www.facebook.com/Ayrikth" rel="me noopener" target="_blank" aria-label="Facebook" title="Facebook"><span class="ico ico-facebook" aria-hidden="true"></span><span class="label">Facebook</span></a>
-              <a class="social" href="mailto:ayriktaheri@gmail.com" aria-label="Email" title="Email"><span class="ico ico-email" aria-hidden="true"></span><span class="label">Email</span></a>
-          </div>
+          <h1 class="big" aria-label="Ayrik Taheri"><span>Ayrik</span> <span>Taheri</span></h1>
+          <p class="based">Based in Austria</p>
         </div>
-        <figure class="hero-photo">
-          <img src="img/portrait-soft.jpg" width="900" height="1125" alt="Ayrik Taheri on a mountain viewpoint above fields and forest" fetchpriority="high">
-        </figure>
-      </div>
-    </section>
-
-    <!-- ───────────── WHAT I DO ───────────── -->
-    <section id="do" class="section alt">
-      <div class="wrap">
-        <h2>What I do</h2>
-        <div class="grid three">
-          <article class="card do">
-            <span class="do-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7.5 14h9"/></svg></span>
-            <h3>Study &amp; Research</h3>
-            <p>BSc Biomedical Engineering at TU Graz, alongside research and study in regenerative medicine and artificial intelligence in healthcare.</p>
-            <ul class="tags"><li>Regenerative medicine</li><li>AI in healthcare</li></ul>
-            <a class="more" href="research.html">Research →</a>
-          </article>
-          <article class="card do">
-            <span class="do-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="4.5" r="2"/><path d="M9 8l2 6-3 7M11 14l4-3 6-5M9 9L4 12"/></svg></span>
-            <h3>Taekwondo coaching</h3>
-            <p>Athlete and coach. I began coaching in 2019 and now teach classes for all ages in Graz.</p>
-            <ul class="tags"><li>Poomsae</li><li>All ages</li></ul>
-            <a class="more" href="#courses">Join a course →</a>
-          </article>
-          <article class="card do">
-            <span class="do-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.6"/><circle cx="17.5" cy="5.5" r="2.6"/><circle cx="17.5" cy="18.5" r="2.6"/><path d="M8.3 10.7l7-3.9M8.3 13.3l7 3.9"/></svg></span>
-            <h3>Social media</h3>
-            <p>Social Media Admin at Segelschule Schwarzlsee, a sailing school in Styria, since October 2026.</p>
-            <ul class="tags"><li>Social media</li><li>Segelschule</li></ul>
-            <a class="more" href="cv.html">See my resume →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ───────────── STORY ───────────── -->
-    <section id="about" class="section">
-      <div class="wrap">
-        <div class="about-grid">
-          <figure class="story-photo">
-            <img src="img/graz-square.jpg" width="760" height="760" loading="lazy" alt="Ayrik Taheri in Graz on a winter evening">
+        <div class="hero-mid">
+          <div class="backing" aria-hidden="true"></div>
+          <figure class="portrait">
+            <img src="img/portrait-soft.jpg" width="900" height="1125" alt="Ayrik Taheri on a mountain viewpoint above fields and forest" fetchpriority="high">
           </figure>
-          <div class="prose">
-            <h2>My story</h2>
-            <!-- EDIT: your story. -->
-            <p>In 2022 I moved from Iran to Austria to gain experience through studying and working, leaving my family and friends behind. It was a hard decision, and I had to start from scratch with a new language, a new system and new people. I'm happy I made it, and Graz is now my home.</p>
-            <p>Life here is more than one thing for me. I learned German up to C1 level, and today I study biomedical engineering at TU Graz while working and running my own business.</p>
-            <p>I'm also still co-manager of Talash, my family's sports club in Iran. <em>Talash</em> means "effort", and our slogan says it best:</p>
-            <blockquote class="quote">A diamond shines through its cut, and a human being through their effort.</blockquote>
-          </div>
+          <!-- EDIT: the things you do -->
+          <ul class="slashes">
+            <li>Co-Manager of Talash Sports Club</li>
+            <li>Biomedical Engineering</li>
+            <li>Taekwondo</li>
+            <li>Social Media Manager</li>
+          </ul>
         </div>
-        <!-- EDIT: change or delete any of these rows -->
-        <dl class="facts">
-            <!-- EDIT: change or delete any of these rows -->
-            <div><dt>Based in</dt><dd>Graz, Austria</dd></div>
-            <div><dt>From</dt><dd>Iran</dd></div>
-            <div><dt>Studying</dt><dd>BSc Biomedical Engineering, TU Graz</dd></div>
-            <div><dt>Sport</dt><dd>Taekwondo Poomsae, athlete &amp; coach</dd></div>
-          </dl>
+        <div class="intro">
+          <!-- EDIT: your short introduction -->
+          <p>I'm a bachelor's student at TU Graz, keen to gain research experience in regenerative medicine and AI in healthcare. Alongside my studies, I run our own family business.</p>
+          <p>Study. Build. Coach.</p>
+        </div>
       </div>
+      <a class="recent" href="#work"><span>Recent work<span class="arr down" aria-hidden="true"></span></span><strong>Regenerative Medicine Explained</strong></a>
     </section>
 
-    <!-- ───────────── COURSES ───────────── -->
-    <section id="courses" class="section alt">
+    <!-- ───────────── SLOGAN ───────────── -->
+    <section class="dark statement" aria-label="The Talash slogan">
       <div class="wrap">
-        <h2>What I offer</h2>
-        <p class="section-intro">Classes you can join, and websites for your business.</p>
-        <!-- EDIT: delete a card when its course is over, or copy one to add a new course. -->
-        <div class="grid two">
-          <article class="card">
-            <img class="card-photo" src="img/taekwondo-class.jpg" width="640" height="348" loading="lazy" alt="Taekwondo class group photo: children in uniforms with two coaches">
-            <p class="meta">Taekwondo · Graz</p>
-            <h3>Taekwondo Poomsae</h3>
-            <p>I teach with Primärsport in Graz, for beginners and advanced students.</p>
-            <p><a class="more" href="https://www.primaersport.at/kurse/id,3408,taekwondo" rel="noopener" target="_blank">Course page →</a></p>
-          </article>
-          <article class="card">
-            <video class="card-photo" width="960" height="540" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback poster="img/stretch-preview.jpg" aria-label="Short preview of stretching exercises"><source src="img/stretch-preview.mp4" type="video/mp4"></video>
-            <p class="meta">For students</p>
-            <h3>Stretch &amp; Recharge</h3>
-            <p>Guided stretching sessions to release tension from long study hours. No experience needed.</p>
-            <p><a class="more" href="https://docs.google.com/forms/d/e/1FAIpQLSdvUqQhwbP7ZY44JfRs8qf5kaZ3eW17Laxt2m-ncF6IPZZvLg/viewform" rel="noopener" target="_blank">Sign up →</a></p>
-          </article>
-          <article class="card">
-            <p class="meta">For businesses</p>
-            <h3>Website design &amp; management</h3>
-            <p>I design websites for businesses and look after them afterwards, so your pages stay up to date.</p>
-            <p><a class="more" href="mailto:ayriktaheri@gmail.com?subject=Website%20enquiry">Ask about a website →</a></p>
-          </article>
-          <article class="card">
-            <p class="meta">German · limited places</p>
-            <h3>German language class</h3>
-            <p>The registration form is in Persian.</p>
-            <p><a class="more" href="https://forms.gle/KhD5qUBsyFhuZdgk6" rel="noopener" target="_blank">Register →</a></p>
-          </article>
-        </div>
+        <p class="corner"><span class="num">01</span><span class="label">Our slogan at Talash</span><span></span></p>
+        <h2 class="reveal">
+          <span>A diamond shines</span>
+          <span class="dim">through its cut,</span>
+          <span class="dim">and a human being</span>
+          <span>through their</span>
+          <span>effort.</span>
+        </h2>
+        <p class="lead-in"><em>Talash</em> means "effort".</p>
       </div>
     </section>
 
     <!-- ───────────── SELECTED WORK ───────────── -->
-    <section id="work" class="section">
+    <section id="work" class="dark works">
       <div class="wrap">
-        <h2>Selected work</h2>
-        <!-- EDIT: copy one <article class="work"> to add another slide. The counter updates by itself. -->
-        <div class="slider">
-          <div class="slides" id="slides" tabindex="0" role="region" aria-label="Selected work, swipe or use the arrows">
-            <article class="work">
-              <a href="https://regenerativemedexplained.com/" rel="noopener" target="_blank" tabindex="-1" aria-hidden="true">
-                <img src="img/work-regen.jpg" width="886" height="562" loading="lazy" alt="">
-              </a>
-              <div>
-                <p class="meta">Website</p>
-                <h3>Regenerative Medicine Explained</h3>
-                <p>How stem cells, engineered tissues and gene editing are used to repair the body, in plain language.</p>
-                <p><a class="more" href="https://regenerativemedexplained.com/" rel="noopener" target="_blank">Visit the website →</a></p>
-              </div>
-            </article>
-            <article class="work">
-              <a href="https://ayrikth.github.io/talash-website/" rel="noopener" target="_blank" tabindex="-1" aria-hidden="true">
-                <img src="img/work-talash.jpg" width="720" height="457" loading="lazy" alt="">
-              </a>
-              <div>
-                <p class="meta">Website · Persian &amp; English</p>
-                <h3>Talash Sports Club</h3>
-                <p>The website of my family's sports club in Iran, with classes, timetable and coaches.</p>
-                <p><a class="more" href="https://ayrikth.github.io/talash-website/" rel="noopener" target="_blank">Visit the website →</a></p>
-              </div>
-            </article>
+        <p class="corner"><span class="label">Websites and social media</span><span class="num">02</span></p>
+        <h2 class="title center reveal"><span>Selected work</span></h2>
+      </div>
+      <!-- EDIT: copy one <article class="work"> to add another slide. The counter updates by itself. -->
+      <div class="room">
+        <svg class="room-walls" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="wall-left" x1="0" x2="1"><stop offset="0" stop-color="#52524f"/><stop offset="1" stop-color="#151515"/></linearGradient>
+            <linearGradient id="wall-right" x1="1" x2="0"><stop offset="0" stop-color="#52524f"/><stop offset="1" stop-color="#151515"/></linearGradient>
+          </defs>
+          <polygon points="0,0 17,11 17,66 0,93" fill="url(#wall-left)"/>
+          <polygon points="100,0 83,11 83,66 100,93" fill="url(#wall-right)"/>
+          <path d="M0 93L17 66M100 93L83 66" stroke="#e6e6e3" stroke-width="2" fill="none" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <div class="slides" id="slides" tabindex="0" role="region" aria-label="Selected work, swipe or use the arrows">
+          <article class="work">
+            <a class="frame" href="https://regenerativemedexplained.com/" rel="noopener" target="_blank" tabindex="-1" aria-hidden="true">
+              <img src="img/work-regen.jpg" width="886" height="562" loading="lazy" alt="">
+            </a>
+            <p class="kind">Website</p>
+            <h3>Regenerative Medicine Explained</h3>
+            <p class="blurb">How stem cells, engineered tissues and gene editing are used to repair the body, in plain language.</p>
+            <a class="view" href="https://regenerativemedexplained.com/" rel="noopener" target="_blank">View site</a>
+          </article>
+          <article class="work">
+            <a class="frame" href="https://ayrikth.github.io/talash-website/" rel="noopener" target="_blank" tabindex="-1" aria-hidden="true">
+              <img src="img/work-talash.jpg" width="720" height="457" loading="lazy" alt="">
+            </a>
+            <p class="kind">Website · Persian &amp; English</p>
+            <h3>Talash Sports Club</h3>
+            <p class="blurb">The website of my family's sports club in Iran, with classes, timetable and coaches.</p>
+            <a class="view" href="https://ayrikth.github.io/talash-website/" rel="noopener" target="_blank">View site</a>
+          </article>
+          <article class="work">
+            <a class="frame" href="https://www.instagram.com/talash_clubklch/" rel="noopener" target="_blank" tabindex="-1" aria-hidden="true">
+              <img src="img/work-talash-instagram.jpg" width="886" height="562" loading="lazy" alt="">
+            </a>
+            <p class="kind">Social media &middot; Instagram</p>
+            <h3>Talash Club on Instagram</h3>
+            <p class="blurb">The Instagram page of my family's sports club, with classes, achievements and everyday life at the club.</p>
+            <a class="view" href="https://www.instagram.com/talash_clubklch/" rel="noopener" target="_blank">View page</a>
+          </article>
+        </div>
+        <div class="slider-nav">
+          <button type="button" class="slide-btn" data-dir="-1" aria-label="Previous work">[ ← ]</button>
+          <span class="slide-count" id="slide-count" aria-live="polite">1/3</span>
+          <button type="button" class="slide-btn" data-dir="1" aria-label="Next work">[ → ]</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── MY STORY ───────────── -->
+    <section id="about" class="dark about">
+      <div class="wrap">
+        <p class="corner"><span class="label">About me</span><span class="num">03</span></p>
+        <h2 class="title center reveal"><span>My story</span></h2>
+        <figure class="me">
+          <img src="img/graz-square.jpg" width="760" height="760" loading="lazy" alt="Ayrik Taheri in Graz on a winter evening">
+          <figcaption>Hello!<br>I'm Ayrik Taheri</figcaption>
+        </figure>
+        <div class="story">
+          <div>
+            <h3>My journey<span class="arr down" aria-hidden="true"></span></h3>
+            <!-- EDIT: your story. -->
+            <p>In 2022 I moved from Iran to Austria to gain experience through studying and working, leaving my family and friends behind. It was a hard decision, and I had to start from scratch with a new language, a new system and new people. I'm happy I made it, and Graz is now my home.</p>
+            <p>Life here is more than one thing for me. I learned German up to C1 level, and today I study biomedical engineering at TU Graz while working and running our own family business.</p>
+            <p>I'm also still co-manager of Talash, my family's sports club in Iran.</p>
           </div>
-          <div class="slider-nav">
-            <button type="button" class="slide-btn" data-dir="-1" aria-label="Previous work">←</button>
-            <span class="slide-count" id="slide-count" aria-live="polite">1 / 2</span>
-            <button type="button" class="slide-btn" data-dir="1" aria-label="Next work">→</button>
+          <div>
+            <h3>In short<span class="arr down" aria-hidden="true"></span></h3>
+            <!-- EDIT: change or delete any of these rows -->
+            <dl>
+              <div><dt>Based in</dt><dd>Graz, Austria</dd></div>
+              <div><dt>From</dt><dd>Iran</dd></div>
+              <div><dt>Studying</dt><dd>BSc Biomedical Engineering, TU Graz</dd></div>
+              <div><dt>Sport</dt><dd>Taekwondo Poomsae, athlete &amp; coach</dd></div>
+            </dl>
           </div>
         </div>
+        <p class="after"><a class="ulink" href="#links">Let's talk<span class="arr" aria-hidden="true"></span></a></p>
+      </div>
+    </section>
+
+    <!-- ───────────── WHAT I OFFER ───────────── -->
+    <section id="courses" class="section offer">
+      <div class="wrap">
+        <div class="head-row">
+          <h2 class="reveal"><span>What I offer</span></h2>
+          <span class="num">04</span>
+        </div>
+        <p class="offer-intro">Websites for your business, and classes you can join.</p>
+      </div>
+      <!-- EDIT: delete a column when a course is over, or copy one to add a new course. -->
+      <div class="wrap cols">
+        <article class="col">
+          <span class="no">00-1</span>
+          <h3>Website design &amp; management</h3>
+          <p>I design websites for businesses and look after them afterwards, so your pages stay up to date.</p>
+          <ol>
+            <li><strong>Talk</strong><br>about your business and what the website needs to do.</li>
+            <li><strong>Design</strong><br>and build the pages, with your feedback.</li>
+            <li><strong>Look after</strong><br>the pages and keep them up to date.</li>
+          </ol>
+          <a class="go ulink" href="mailto:ayriktaheri@gmail.com?subject=Website%20enquiry">Ask about a website<span class="arr" aria-hidden="true"></span></a>
+        </article>
+        <article class="col">
+          <span class="no">00-2</span>
+          <h3>Taekwondo Poomsae</h3>
+          <p>I teach with Primärsport in Graz, for beginners and advanced students.</p>
+          <div class="media"><img src="img/taekwondo-class.jpg" width="640" height="348" loading="lazy" alt="Taekwondo class group photo: children in uniforms with two coaches"></div>
+          <a class="go ulink" href="https://www.primaersport.at/kurse/id,3408,taekwondo" rel="noopener" target="_blank">Course page<span class="arr" aria-hidden="true"></span></a>
+        </article>
+        <article class="col">
+          <span class="no">00-3</span>
+          <h3>Stretch &amp; Recharge</h3>
+          <p>Guided stretching sessions to release tension from long study hours. No experience needed.</p>
+          <div class="media"><video width="960" height="540" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback poster="img/stretch-preview.jpg" aria-label="Short preview of stretching exercises"><source src="img/stretch-preview.mp4" type="video/mp4"></video></div>
+          <a class="go ulink" href="https://docs.google.com/forms/d/e/1FAIpQLSdvUqQhwbP7ZY44JfRs8qf5kaZ3eW17Laxt2m-ncF6IPZZvLg/viewform" rel="noopener" target="_blank">Sign up<span class="arr" aria-hidden="true"></span></a>
+        </article>
+        <article class="col">
+          <span class="no">00-4</span>
+          <h3>German language class</h3>
+          <p>Limited places. The registration form is in Persian.</p>
+          <div class="media word" aria-hidden="true"><span lang="de">Deutsch</span></div>
+          <a class="go ulink" href="https://forms.gle/KhD5qUBsyFhuZdgk6" rel="noopener" target="_blank">Register<span class="arr" aria-hidden="true"></span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ───────────── WHAT I DO ───────────── -->
+    <section id="do" class="section do">
+      <div class="wrap">
+        <div class="head-row">
+          <h2 class="reveal"><span>What I do</span></h2>
+          <span class="num">05</span>
+        </div>
+        <p class="aside">Study, sport and the web, from Graz.</p>
+        <ul class="list">
+          <li><a href="https://ayrikth.github.io/talash-website/" rel="noopener" target="_blank"><span class="idx">/1</span><strong>Sports Club Co-Manager</strong><small>Talash Sports Club, Kelachay, Iran</small><span class="arr" aria-hidden="true"></span></a></li>
+          <li><a href="research.html"><span class="idx">/2</span><strong>Study &amp; Research</strong><small>BSc Biomedical Engineering, TU Graz · regenerative medicine, AI in healthcare</small><span class="arr" aria-hidden="true"></span></a></li>
+          <li><a href="https://www.primaersport.at/kurse/id,3408,taekwondo" rel="noopener" target="_blank"><span class="idx">/3</span><strong>Taekwondo Coaching</strong><small>Primärsport Graz · coaching since 2019</small><span class="arr" aria-hidden="true"></span></a></li>
+          <li><a href="cv.html"><span class="idx">/4</span><strong>Social Media Manager</strong><small>Social Media Admin, Segelschule Schwarzlsee · since October 2026</small><span class="arr" aria-hidden="true"></span></a></li>
+        </ul>
       </div>
     </section>
 
     <!-- ───────────── CONNECT ───────────── -->
-    <section id="links" class="section connect-band">
-      <div class="wrap connect-grid">
-        <div>
-          <h2>Let's connect</h2>
-          <p>LinkedIn is the best way to reach me professionally.</p>
-          <a class="btn primary with-ico" href="https://www.linkedin.com/in/ayrik-biomed/" rel="me noopener" target="_blank"><span class="ico ico-linkedin" aria-hidden="true"></span>Connect on LinkedIn</a>
-          <div class="direct">
-            <p class="direct-label">Direct contact</p>
-            <a class="btn direct-mail" href="mailto:ayriktaheri@gmail.com"><span class="ico ico-email" aria-hidden="true"></span>Email me</a>
-          </div>
+    <section id="links" class="section connect">
+      <div class="wrap">
+        <p class="kicker">A project, a job or a research position?</p>
+        <h2 class="title reveal"><span>Let's connect</span></h2>
+
+        <!-- This form opens the visitor's own email app with the message filled in. Nothing is sent or stored by the site. -->
+        <form class="form" id="write" action="mailto:ayriktaheri@gmail.com" method="post" enctype="text/plain">
+          <label class="field"><span>Your name*</span><input type="text" name="name" autocomplete="name" required></label>
+          <label class="field"><span>How can I help you?*</span><textarea name="message" rows="3" required></textarea></label>
+          <fieldset>
+            <legend>It is about</legend>
+            <div class="choices">
+              <label><input type="radio" name="topic" value="Website" checked><span>Website</span></label>
+              <label><input type="radio" name="topic" value="Class"><span>Class</span></label>
+              <label><input type="radio" name="topic" value="Job or research"><span>Job / research</span></label>
+            </div>
+          </fieldset>
+          <button class="send" type="submit">Write the email<span class="arr" aria-hidden="true"></span></button>
+          <p class="note">Opens your email app with your message filled in.</p>
+        </form>
+
+        <div class="direct">
+          <ul class="elsewhere">
+            <li><a class="ulink" href="https://www.linkedin.com/in/ayrik-biomed/" rel="me noopener" target="_blank"><span class="ico ico-linkedin" aria-hidden="true"></span>LinkedIn<span class="arr" aria-hidden="true"></span></a></li>
+            <li><a class="ulink" href="https://www.instagram.com/ayriktaheri" rel="me noopener" target="_blank"><span class="ico ico-instagram" aria-hidden="true"></span>Instagram<span class="arr" aria-hidden="true"></span></a></li>
+            <li><a class="ulink" href="https://www.facebook.com/Ayrikth" rel="me noopener" target="_blank"><span class="ico ico-facebook" aria-hidden="true"></span>Facebook<span class="arr" aria-hidden="true"></span></a></li>
+            <li><span class="off"><span class="ico ico-youtube" aria-hidden="true"></span>YouTube (deactivated)</span></li>
+            <li><a class="ulink" href="https://ayriktaheri.substack.com" rel="me noopener" target="_blank"><span class="ico ico-substack" aria-hidden="true"></span>Substack<span class="arr" aria-hidden="true"></span></a></li>
+          </ul>
         </div>
-        <ul class="channels">
-          <li><a href="https://www.instagram.com/ayriktaheri" rel="me noopener" target="_blank"><span class="ico ico-instagram" aria-hidden="true"></span><span class="who"><strong>Instagram</strong><small>Sport and hobbies</small></span><span class="go" aria-hidden="true">→</span></a></li>
-          <li><a href="https://www.facebook.com/Ayrikth" rel="me noopener" target="_blank"><span class="ico ico-facebook" aria-hidden="true"></span><span class="who"><strong>Facebook</strong><small>My profile</small></span><span class="go" aria-hidden="true">→</span></a></li>
-          <li><span class="off"><span class="ico ico-youtube" aria-hidden="true"></span><span class="who"><strong>YouTube</strong><small>Currently deactivated</small></span></span></li>
-          <li><a href="https://ayriktaheri.substack.com" rel="me noopener" target="_blank"><span class="ico ico-substack" aria-hidden="true"></span><span class="who"><strong>Substack</strong><small>Longer pieces</small></span><span class="go" aria-hidden="true">→</span></a></li>
-        </ul>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="end">
     <div class="wrap">
-      <span>© <span id="year">2026</span> Ayrik Taheri</span>
-      <a href="#top">Back to top ↑</a>
+      <div class="end-row">
+        <p>Graz, Austria <span id="clock"></span></p>
+        <p><a href="#top">Back to top ↑</a></p>
+        <p>© <span id="year">2027</span> Ayrik Taheri</p>
+      </div>
     </div>
   </footer>
 
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>
+    /* Header turns dark over dark sections; big names fill the width; headlines slide in. */
+    (function () {
+      var header = document.querySelector('.site-header');
+      var darks = Array.prototype.slice.call(document.querySelectorAll('.dark'));
+      function theme() {
+        var y = header.offsetHeight / 2;
+        header.classList.toggle('on-dark', darks.some(function (section) {
+          var box = section.getBoundingClientRect();
+          return box.top <= y && box.bottom > y;
+        }));
+      }
+      function fit() {
+        document.querySelectorAll('.big').forEach(function (line) {
+          line.style.fontSize = '100px';
+          var words = Array.prototype.slice.call(line.children);
+          var stacked = getComputedStyle(line).flexDirection === 'column';
+          var widths = words.map(function (word) { return word.offsetWidth; });
+          var natural = stacked ? Math.max.apply(null, widths)
+            : widths.reduce(function (sum, w) { return sum + w; }, 0) + 18 * (words.length - 1);
+          if (natural) line.style.fontSize = (100 * (line.clientWidth - 4) / natural) + 'px';
+        });
+      }
+      window.addEventListener('scroll', theme, { passive: true });
+      window.addEventListener('resize', function () { fit(); theme(); });
+      fit();
+      theme();
+      if (document.fonts) document.fonts.ready.then(fit);
+
+      var reveals = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        reveals.forEach(function (el) { el.classList.add('in'); });
+      } else {
+        var seen = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) { entry.target.classList.add('in'); seen.unobserve(entry.target); }
+          });
+        }, { threshold: 0.15 });
+        reveals.forEach(function (el) { seen.observe(el); });
+      }
+
+      var clock = document.getElementById('clock');
+      function tick() {
+        try {
+          clock.textContent = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Vienna', hour: '2-digit', minute: '2-digit', timeZoneName: 'shortOffset' }).format(new Date());
+        } catch (e) { clock.textContent = ''; }
+      }
+      tick();
+      setInterval(tick, 20000);
+
+      var form = document.getElementById('write');
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var name = form.elements.name.value.trim();
+        var text = form.elements.message.value.trim();
+        var topic = form.elements.topic.value;
+        window.location.href = 'mailto:ayriktaheri@gmail.com?subject=' + encodeURIComponent(topic + ' enquiry from ' + name) +
+          '&body=' + encodeURIComponent(text + '\n\n' + name);
+      });
+    })();
+  </script>
   <script>
     /* Selected work slider: moves every 3 seconds, plus arrows and counter.
        It waits while the pointer or keyboard is on it, and stays still for
@@ -274,12 +386,12 @@
       var mouse = window.matchMedia('(hover: hover)');
       var timer;
       function current() { return Math.round(track.scrollLeft / track.clientWidth); }
-      function show() { count.textContent = (current() + 1) + ' / ' + total; }
+      function show() { count.textContent = (current() + 1) + '/' + total; }
       function go(index) {
         track.scrollTo({ left: ((index + total) % total) * track.clientWidth, behavior: calm.matches ? 'auto' : 'smooth' });
       }
       function busy() {
-        return document.hidden || (mouse.matches && box.matches(':hover')) || box.querySelector(':focus-visible');
+        return document.hidden || (mouse.matches && box.querySelector('.frame:hover, .view:hover, .slider-nav:hover')) || box.querySelector(':focus-visible');
       }
       function restart() {
         clearInterval(timer);
